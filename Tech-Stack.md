@@ -4,7 +4,7 @@ Die Website wird über [Vercel](https://vercel.com/) gehostet.
 
 ## "Backend"
 ### Database
-Wir nutzen Superbase als Datenbank und Speicherort für die erstellten PDFs
+Wir nutzen [Superbase](https://supabase.com/) als Datenbank und Speicherort für die erstellten PDFs
 ### Authentication
 User können sich Authentifizieren über:
 * Spotify
