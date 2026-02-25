@@ -11,4 +11,5 @@ User können sich Authentifizieren über:
 * Google
 * Username + Passwort
 * Apple
+
 (Wenn User sich über einen anderen Service als Spotify authentifizieren müssen sie zusätzlich ihr Spotify-Konto verknüpfen)
