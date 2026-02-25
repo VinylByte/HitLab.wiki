@@ -1,4 +1,10 @@
 ## Frontend
+### Tech Stack
+* [HeroUI](https://www.heroui.com/)
+* React
+* TypeScript
+* Vite
+* NPM
 ### Hosting
 Die Website wird über [Vercel](https://vercel.com/) gehostet.
 
